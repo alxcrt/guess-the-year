@@ -1,5 +1,5 @@
 <script>
-	import '../app.postcss';
+	import '../app.css';
 </script>
 
 <svelte:head>
@@ -11,3 +11,6 @@
 >
 	<slot />
 </div>
+<p class="my-6 text-center text-sm text-gray-500">
+	Made by <a class="underline" href="https://alexcretu.com">Alex Cretu</a>
+</p>
